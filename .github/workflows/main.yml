@@ -1,4 +1,4 @@
-name: terraform
+name: OIDC terraform
 
 on:
   workflow_dispatch:
