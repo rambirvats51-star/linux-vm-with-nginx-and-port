@@ -52,7 +52,7 @@ jobs:
     needs: terraform-plan
 
     environment:
-      name: prod
+      name: dev
 
     steps:
       - name: Checkout Repository
