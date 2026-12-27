@@ -1,4 +1,4 @@
-name: Azure-Deployment
+name: terraform
 
 on:
   workflow_dispatch:
